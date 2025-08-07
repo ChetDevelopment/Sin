@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/index.css">
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box; */
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    overflow-y: auto;
+}
+
+/* <---header--> */
+header {
+    display: flex;
+    flex: .3;
+    justify-content: space-between;
+    background: #ffff;
+}
+
+.header-left {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 40px;
+    color: #E2E2E2;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.header-right {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px;
+    gap: 50px;
+}
+
+.header-right a {
+    color: black;
+    text-decoration: none;
+}
+
+.header-right .button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 45px;
+    width: 110px;
+    font-weight: bold;
+    background: #000;
+    color: white;
+}
+
+/* <---main--> */
+.one {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex: 20;
+    background: #000;
+    color: white;
+    padding: 30PX;
+    gap: 20px;
+}
+
+.first {
+    display: flex;
+    flex-direction: row;
+}
+
+.container {
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    width: 900px;
+    height: 700px;
+    gap: 20px;
+}
+
+.container h2 {
+    padding-top: 30px;
+    font-size: 60px;
+}
+
+p {
+    font-size: 25px;
+}
+
+.img {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+}
+
+.form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 600px;
+    height: 800px;
+    background-color: white;
+    border-radius: 20px;
+
+}
+
+.full-name {
+    display: flex;
+    padding: 10px;
+    gap: 20px;
+}
+
+.first-name {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+label {
+    padding: 10px;
+    color: rgba(0, 0, 0, 0.884);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+input {
+    width: 180px;
+    height: 30px;
+    border-radius: 50px;
+    padding: 30px;
+    margin: 10px;
+    font-size: 20px;
+    border: none;
+    outline: none;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+}
+
+form button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 2.5px;
+}
+
+button {
+    display: flex;
+    width: 90%;
+    height: 70px;
+    border: none;
+    outline: none;
+    background-color: #FF0048;
+    border-radius: 50px;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.second {
+    display: flex;
+    background-color: white;
+    width: 100%;
+    height: 1000px;
+}
+
+/* <---footer--> */
+footer {
+    flex: .3;
+}
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1 class="header-left">Leader Page</h1>
+        <nav class="header-right">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Contact</a>
+            <a class="button" href="#">Get started</a>
+        </nav>
+    </header>
+    <main class="one">
+       <div class="first">
+         <div class="container">
+            <h2>A dedicated <br> team to grow <br> your company</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa rerum vel similique commodi alias? Ab
+                accusantium nihil sunt aspernatur, corporis, quo voluptates praesentium nam quasi saepe iusto vel cum
+                ipsum.</p>
+            <div class="img">
+                <svg xmlns="http://www.w3.org/2000/svg" width="45" height="40" fill="blue" viewBox="0 0 16 16">
+                    <path d="M16 8a8 8 0 1 1-16 0 8 8 0 0 1 16 0zM7 10.5l5-5-.7-.7L7 9.1 4.7 6.8l-.7.7L7 10.5z" />
+                </svg>
+                <p>Emin nunc faucibus a pellentesque sit amet</p>
+            </div>
+            <div class="img">
+                <svg xmlns="http://www.w3.org/2000/svg" width="45" height="40" fill="blue" viewBox="0 0 16 16">
+                    <path d="M16 8a8 8 0 1 1-16 0 8 8 0 0 1 16 0zM7 10.5l5-5-.7-.7L7 9.1 4.7 6.8l-.7.7L7 10.5z" />
+                </svg>
+                <p>Emin nunc faucibus a pellentesque sit amet</p>
+            </div>
+            <div class="img">
+                <svg xmlns="http://www.w3.org/2000/svg" width="45" height="40" fill="blue" viewBox="0 0 16 16">
+                    <path d="M16 8a8 8 0 1 1-16 0 8 8 0 0 1 16 0zM7 10.5l5-5-.7-.7L7 9.1 4.7 6.8l-.7.7L7 10.5z" />
+                </svg>
+                <p>Emin nunc faucibus a pellentesque sit amet</p>
+            </div>
+        </div>
+        <div class="form">
+            <form action="#">
+                <div class="full-name">
+                    <div class="first-name">
+                        <label for="name">First Name</label>
+                        <input type="name" for="name" id="First Name" placeholder="First name">
+                    </div>
+                    <div class="first-name">
+                        <label for="name">Last Name</label>
+                        <input type="name" for="name" id="Last Name" placeholder="Last name">
+                    </div>
+                </div>
+                <div class="full-name">
+                    <div class="first-name">
+                        <label for="email">Email</label>
+                        <input type="email" for="email" id="EmailName" placeholder="Emaxple@gmail.com">
+                    </div>
+                    <div class="first-name">
+                        <label for="number">Phone</label>
+                        <input type="number" for="number" id="Phone Name" placeholder="(+855) 123456789">
+                    </div>
+                </div>
+                <div class="full-name">
+                    <div class="first-name">
+                        <label for="text">Company</label>
+                        <input type="text" for="text" id="text" placeholder="Company">
+                    </div>
+                    <div class="first-name">
+                        <label for="text">Role</label>
+                        <input type="text" for="text" id="text" placeholder="Role">
+                    </div>
+                </div>
+                <div class="btn">
+                    <button>Get started</button>
+                </div>
+            </form>
+        </div>
+       </div>
+       
+    </main>
+    <main class="second">
+        <div class="lorem">
+            <h4>Trusted by smart people in more than 140 <br> countries</h4>
+       </div>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+
+</html>
